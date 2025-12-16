@@ -15,3 +15,4 @@ wget
 ftp
 ssh
 netstat
+ping
