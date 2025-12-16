@@ -1,0 +1,4 @@
+ifconfig
+if
+ping
+wget
